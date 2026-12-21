@@ -6,9 +6,9 @@ exchange-calendars>=4.13.2,<5
 keyboard==0.13.5
 matplotlib==3.11.2
 numpy==2.5.5
-pandas==3.1.1
+pandas==3.1.2
 python-dotenv==1.2.4
-PyYAML==6.0.4
+PyYAML==6.0.5
 Requests==2.34.2
 rich==15.0.0
 selenium==4.55.0
